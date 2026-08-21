@@ -17,8 +17,8 @@
 
 ## 当前学习进度
 
-> 最后更新：2026-08-19  
-> 当前状态：🟡 下一步观看 RSS 2024 Hands-on Supervised Policy Learning Part I
+> 最后更新：2026-08-21  
+> 当前状态：🟡 下一步在 LeRobot 中查看一个数据集样本，并对应 Observation、Action、Trajectory、Policy、BC 与 Rollout
 
 ### 当前路线
 
@@ -31,8 +31,8 @@
   - [x] Part 5：DAgger 如何通过聚合数据缓解分布偏移。
 - [ ] 参考阅读：南京大学 LAMDA《模仿学习简洁教程》的 2.2、3.1、3.2（只在需要补充推导或术语时阅读）。
 - [x] [RSS 2024 — Supervised Policy Learning for Real Robots](https://supervised-robot-learning.github.io/) 的 Introduction。
-- [ ] 观看 RSS 2024 的 Hands-on Supervised Policy Learning Part I：理解数据集的 open-loop replay、BC-MLP、Nearest Neighbor / VINN，以及噪声和多模态造成的失败。
-- [ ] 在 RoboTwin 中找到 Observation、Action、Trajectory、Policy、BC 和 Rollout 的具体对应；用一个任务把 `observation → policy → action → rollout` 串起来。
+- [x] 观看 RSS 2024 的 Hands-on Supervised Policy Learning Part I：理解数据集的 open-loop replay、BC-MLP、Nearest Neighbor / VINN，以及噪声和多模态造成的失败。
+- [ ] 在 LeRobot 中查看一个数据集样本，并对应 Observation、Action、Trajectory、Policy、BC 和 Rollout；用一个任务把 `observation → policy → action → rollout` 串起来。此步不要求安装 RoboTwin 或训练模型。
 - [ ] 观看 RSS 2024 的 Hands-on Supervised Policy Learning Part II：比较 BeT / VQ-BeT 的 token 化动作生成与 Diffusion Policy 的去噪动作生成。
 - [ ] 观看 RSS 2024 的 Practitioners 部分：记录真实部署中与数据采集、失败恢复和评测有关的经验。
 - [ ] 继续本计划 Day 3：从 RT-1 到 RT-2。
@@ -56,6 +56,8 @@
 | 2026-08-17 | CS285 Part 4：Quantifying Compounding Error | ✅ 完成 | 已理解最坏情况下误差会随任务 horizon 呈 O(H²ε) 累积 |
 | 2026-08-17 | CS285 Part 5：DAgger | ✅ 完成 | 已理解聚合模型访问状态与专家纠正标签，以缓解分布偏移 |
 | 2026-08-19 | RSS 2024：Supervised Policy Learning for Real Robots — Introduction | ✅ 完成 | BC 已能驱动复杂真实机器人操作，但仍受分布偏移、多模态动作与鲁棒性限制；须以严格的闭环评测验证改进。 |
+| 2026-08-21 | RSS 2024：Hands-on Supervised Policy Learning Part I | ✅ 完成 | 已学习 open-loop replay、BC-MLP、Nearest Neighbor / VINN，以及噪声与多模态动作的局限。 |
+| 2026-08-21 | 工具路线选择 | ✅ 完成 | 当前以 LeRobot 作为数据、策略与推理学习主线；后期使用 RoboTwin 做双臂、闭环与鲁棒性评测。 |
 | 2026-08-13 | LAMDA《模仿学习简洁教程》 | ⏸️ 参考资料 | 用于补充 2.2、3.1、3.2 的理论与推导 |
 
 ## 2. 先建立一个最小心智模型
